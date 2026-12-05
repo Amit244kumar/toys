@@ -1,0 +1,6 @@
+- This is a frontend-only client design. Keep demo catalog data in `src/helpers/demo-data.ts` and owner sample records in `src/helpers/admin-data.ts`.
+- Follow the Tagtails-style directory casing: `src/Components/{Common,Admin,UI}`, `src/Layouts`, `src/Routes`, and `src/pages/{Public,Authentication,Portal,Admin}`. Page folders use `index.tsx`. Use the `@/` import alias.
+- Keep route definitions in `src/Routes/allRoutes.tsx` and route/layout composition in `src/Routes/index.tsx`. All owner pages must live under `/admin`.
+- Do not add API folders, backend SDKs, network calls or real authentication without the user's instruction. Demo user state lives in `src/auth`.
+- Keep the storefront playful with light surfaces and faded decorative stickers. Keep the owner workspace conventional and readable. Respect reduced-motion preferences.
+- Use `npm run build`, `npm test`, and `npm run check:routes` for relevant verification. Browser verification limits must be stated honestly.
